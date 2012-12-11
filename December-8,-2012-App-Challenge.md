@@ -11,11 +11,15 @@ Alameda County Parks & Recreation Finder or ACPR Finder is an app that displays 
 This app is described as the Yelp for food stamp users. The app helps people make the most of their funds by finding the store that meets their needs whether that is distance, price or quality. It lets users rate stores, comment about types of food available and identify the ones gouging shoppers or that should not qualify to accept SNAP, the new name for food stamps. 
 
 Honorable Mentions
+
 ACPOI
 An app that displays points of interest in Alameda County. 
+
 Alameda Seniors 
 Uses Alameda County datasets to show where senior services are available. 
+
 Click.Find.Help!
 Helps public find services based upon their zip code. 
+
 ParkSafe
 App not only displays available parking but uses Alameda County crime data to show the "safest" places to park. 
